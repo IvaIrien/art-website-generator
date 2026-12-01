@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+
+    <head>
+        <script src="https://unpkg.com/lucide@latest"></script>
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+<title>Art Inspired Generator</title>
+    </head>
+
+<body>
+<header>
+
+<div class="logo">
+    <span class="logo-title">Art Inspired</span>
+    <span class="logo-subtitle">Website Generator</span>
+</div>
+
+<nav>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="about.html">About</a>
+</nav>
+
+<a href="portfolio.html" class="portfolio-button">
+    <i data-lucide="code-2"></i>
+    My Portfolio
+</a>
+
+</header>
+
+    <section class="hero">
+        <h1>Where Art Meets Web Design</h1>
+    <p>
+    Let art inspire your next creation.
+    Discover beautiful colour palettes, creative layouts
+    and design elements inspired by timeless masterpieces.
+    </p>
+        <a href="#gallery" class="hero-button">
+    Explore the Gallery ↓
+        </a>
+</section>
+
+<section class="features">
+
+    <div class="feature">
+        <i data-lucide="palette"></i>
+
+    <div class="feature-text">
+        <h3>Colour Palettes</h3>
+        <p>Discover beautiful colour combinations
+    inspired by timeless artworks.</p>
+    </div>
+
+    </div>
+
+    <div class="feature">
+        <i data-lucide="layout-template"></i>
+
+    <div class="feature-text">
+        <h3>Website Layouts</h3>
+        <p>
+    Explore creative website layouts
+    inspired by classic works of art.
+        </p>
+    </div>
+
+    </div>
+
+    <div class="feature">
+        <i data-lucide="code"></i>
+
+    <div class="feature-text">
+        <h3>Code Snippets</h3>
+        <p>Discover useful HTML, CSS and JavaScript
+    examples to bring your ideas to life.
+        </p>
+    </div>
+    
+        </div>
+
+    <div class="feature">
+        <i data-lucide="mouse-pointer-click"></i>
+
+    <div class="feature-text">
+        <h3>UI Elements</h3>
+        <p>Find beautifully styled buttons,
+    navigation menus and interactive elements.
+        </p>
+    </div>
+    
+    </div>
+
+</section>
+
+<section class="gallery-intro">
+        <h2>Choose the artworks</h2>
+        <p>Select a painting to generate your design inspiration kit.</p>
+</section>
+
+<p id="selection">
+    Choose a painting to generate a design
+</p>
+
+<div class="gallery" id="gallery">
+
+    <section class = "painting">
+    <h2>Claude Monet</h2>
+    <h3>The Garden at Argenteuil</h3>
+    <p>1873</p>
+
+    <span class="painting-arrow">
+        <i data-lucide="arrow-right"></i>
+    </span>
+    
+    <div class="image-box">
+        <img src="garden.jpg" alt="The Garden at Argenteuil by Claude Monet">
+    </div>
+
+</section>
+
+<section class = "painting">
+    <h2>John Constable</h2>
+    <h3>Salisbury Cathedral From the Meadows</h3>
+
+    <span class="painting-arrow">
+        <i data-lucide="arrow-right"></i>
+    </span>
+
+    <p>1831</p>
+
+    <div class="image-box">
+        <img src="constable.jpg" alt="Salisbury Cathedral From the Meadows by John Constable">
+    </div>
+</section>
+
+<section class="painting">
+    <h2>Alphonse Mucha</h2>
+    <h3>"Daydream"</h3>
+
+    <span class="painting-arrow">
+        <i data-lucide="arrow-right"></i>
+    </span>
+
+    <p>1897</p>
+
+    <div class="image-box">
+        <img src="mucha.png" alt="Daydream by Alphonse Mucha">
+    </div>
+</section>
+
+<section class="painting">
+    <h2>Claude Monet</h2>
+    <h3>Water Lilies</h3>
+
+    <span class="painting-arrow">
+        <i data-lucide="arrow-right"></i>
+    </span>
+
+    <p>1906</p>
+
+    <div class="image-box">
+        <img src="lili.png" alt="Water Lilies by Claude Monet">
+    </div>
+</section>
+
+<section class="painting">
+    <h2>Vincent van Gogh</h2>
+    <h3>Almond Blossom</h3>
+
+    <span class="painting-arrow">
+        <i data-lucide="arrow-right"></i>
+    </span>
+
+    <p>1890</p>
+
+    <div class="image-box">
+        <img src="gogh.jpg" alt="Almond Blossom by Vincent van Gogh">
+    </div>
+</section>
+
+</div>
+
+
+    <section id="inspiration-kit">
+        <h2>Your Design Inspiration</h2>
+        <p>Select a painting above to explore its design possibilities.</p>
+    
+    <div class="layout-preview" id="monet-preview">
+        <h3>Website Layout Preview</h3>
+    <div class="preview-navbar">
+        <span>Maison Fleur</span>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Our Story</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+    <div class="colour-palette">
+        <h3>Monet's Colour Palette</h3>
+        <div class="palette-colours">
+
+            <div class="colour-item">
+                <div class="colour-swatch" style="background-color: #6F8B65;"></div>
+                <p>Sage Green</p>
+                <small class="copy-colour" data-colour="#6F8B65">#6F8B65</small>
+            </div>
+
+            <div class="colour-item">
+            <div class="colour-swatch" style="background-color: #E8C6A7;"></div>
+                <p>Peach</p>
+                <small>#E8C6A7</small>
+            </div>
+
+            <div class="colour-item">
+            <div class="colour-swatch" style="background-color: #D8B95B;"></div>
+                <p>Golden Yellow</p>
+                <small>#D8B95B</small>
+            </div>
+
+            <div class="colour-item">
+            <div class="colour-swatch" style="background-color: #A8BED1;"></div>
+                <p>Soft Blue</p>
+                <small>#A8BED1</small>
+            </div>
+
+            <div class="colour-item">
+            <div class="colour-swatch" style="background-color: #F5EBDD;"></div>
+                <p>Ivory</p>
+                <small>#F5EBDD</small>
+            </div>
+        </div>
+    </div>
+ 
+    </section>
+
+
+
+
+</div>
+<script src="script.js"></script>
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>
