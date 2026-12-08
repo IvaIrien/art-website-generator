@@ -1,0 +1,594 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Art Inspired Generator</title>
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            <span class="logo-title">Art Inspired</span>
+            <span class="logo-subtitle">Website Generator</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="about.html">About</a>
+        </nav>
+
+        <a href="portfolio.html" class="portfolio-button">
+            <i data-lucide="code-2"></i>
+            My Portfolio
+        </a>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <h1>Where Art Meets Web Design</h1>
+
+        <p>
+            Let art inspire your next creation.
+            Discover beautiful colour palettes, creative layouts
+            and design elements inspired by timeless masterpieces.
+        </p>
+
+        <a href="#gallery" class="hero-button">
+            Explore the Gallery ↓
+        </a>
+
+    </section>
+
+
+    <!-- WEBSITE FEATURES -->
+    <section class="features" id="how-it-works">
+
+        <div class="feature">
+            <i data-lucide="palette"></i>
+
+            <div class="feature-text">
+                <h3>Colour Palettes</h3>
+                <p>
+                    Discover beautiful colour combinations
+                    inspired by timeless artworks.
+                </p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <i data-lucide="layout-template"></i>
+
+            <div class="feature-text">
+                <h3>Website Layouts</h3>
+                <p>
+                    Explore creative website layouts
+                    inspired by classic works of art.
+                </p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <i data-lucide="code"></i>
+
+            <div class="feature-text">
+                <h3>Code Snippets</h3>
+                <p>
+                    Discover useful HTML, CSS and JavaScript
+                    examples to bring your ideas to life.
+                </p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <i data-lucide="mouse-pointer-click"></i>
+
+            <div class="feature-text">
+                <h3>UI Elements</h3>
+                <p>
+                    Find beautifully styled buttons,
+                    navigation menus and interactive elements.
+                </p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY INTRO -->
+    <section class="gallery-intro">
+
+        <h2>Choose the artworks</h2>
+
+        <p>
+            Select a painting to generate your design inspiration kit.
+        </p>
+
+    </section>
+
+
+    <!-- SELECTED PAINTING -->
+    <p id="selection">
+        Choose a painting to generate a design
+    </p>
+
+
+    <!-- ARTWORK GALLERY -->
+    <div class="gallery" id="gallery">
+
+        <!-- PAINTING 1: MONET -->
+        <section class="painting">
+
+            <h2>Claude Monet</h2>
+            <h3>The Garden at Argenteuil</h3>
+            <p>1873</p>
+
+            <span class="painting-arrow">
+                <i data-lucide="arrow-right"></i>
+            </span>
+
+            <div class="image-box">
+                <img src="garden.jpg" alt="The Garden at Argenteuil by Claude Monet">
+            </div>
+
+        </section>
+
+
+        <!-- PAINTING 2: CONSTABLE -->
+        <section class="painting">
+
+            <h2>John Constable</h2>
+            <h3>Salisbury Cathedral From the Meadows</h3>
+            <p>1831</p>
+
+            <span class="painting-arrow">
+                <i data-lucide="arrow-right"></i>
+            </span>
+
+            <div class="image-box">
+                <img src="constable.jpg" alt="Salisbury Cathedral From the Meadows by John Constable">
+            </div>
+
+        </section>
+
+
+        <!-- PAINTING 3: MUCHA -->
+        <section class="painting">
+
+            <h2>Alphonse Mucha</h2>
+            <h3>"Daydream"</h3>
+            <p>1897</p>
+
+            <span class="painting-arrow">
+                <i data-lucide="arrow-right"></i>
+            </span>
+
+            <div class="image-box">
+                <img src="mucha.png" alt="Daydream by Alphonse Mucha">
+            </div>
+
+        </section>
+
+
+        <!-- PAINTING 4: MONET WATER LILIES -->
+        <section class="painting">
+
+            <h2>Claude Monet</h2>
+            <h3>Water Lilies</h3>
+            <p>1906</p>
+
+            <span class="painting-arrow">
+                <i data-lucide="arrow-right"></i>
+            </span>
+
+            <div class="image-box">
+                <img src="lili.png" alt="Water Lilies by Claude Monet">
+            </div>
+
+        </section>
+
+
+        <!-- PAINTING 5: VAN GOGH -->
+        <section class="painting">
+
+            <h2>Vincent van Gogh</h2>
+            <h3>Almond Blossom</h3>
+            <p>1890</p>
+
+            <span class="painting-arrow">
+                <i data-lucide="arrow-right"></i>
+            </span>
+
+            <div class="image-box">
+                <img src="gogh.jpg" alt="Almond Blossom by Vincent van Gogh">
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <!-- DESIGN INSPIRATION KIT -->
+    <section id="inspiration-kit">
+
+        <h2>Your Design Inspiration</h2>
+
+        <p>
+            Select a painting above to explore its design possibilities.
+        </p>
+
+
+        <!-- DESIGN PERSONALITY -->
+        <div class="design-personality">
+
+            <h3>🌿 Design Personality</h3>
+
+            <p>
+                Romantic, natural and elegant.
+                Inspired by Monet's colourful gardens,
+                this design combines soft colours,
+                delicate details and a peaceful atmosphere.
+            </p>
+
+        </div>
+
+
+        <!-- WEBSITE LAYOUT BLUEPRINTS -->
+        <div class="layout-ideas">
+
+            <h3>Website Layout Ideas</h3>
+
+            <div class="layout-options">
+
+                <!-- HERO LAYOUT -->
+                <div class="layout-option">
+
+                    <h4>1. Hero Layout</h4>
+
+                    <div class="wireframe">
+
+                        <!-- NAVIGATION -->
+                        <div class="wireframe-nav">
+                            <span>LOGO</span>
+                            <span>Home | Gallery | About</span>
+                        </div>
+
+
+                        <!-- HERO AREA -->
+                        <div class="wireframe-hero">
+
+                            <h4>Main Title</h4>
+
+                            <p>Short description</p>
+
+                            <button type="button">
+                                Button
+                            </button>
+
+                        </div>
+
+
+                        <!-- THREE FEATURE CARDS -->
+                        <div class="wireframe-features">
+
+                            <div>Feature 1</div>
+
+                            <div>Feature 2</div>
+
+                            <div>Feature 3</div>
+
+                        </div>
+
+
+                        <!-- IMAGE AND TEXT CONTENT -->
+                        <div class="wireframe-content">
+
+                            <div class="wireframe-image"></div>
+
+                            <div>
+                                <h4>Section Title</h4>
+                                <p>Text content goes here.</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <p>Hero Layout</p>
+
+                </div>
+
+                <!-- GALLERY LAYOUT -->
+<div class="layout-option">
+
+    <h4>2. Gallery Layout</h4>
+
+    <div class="wireframe">
+
+        <div class="wireframe-nav">
+            <span>LOGO</span>
+            <span>Home | Gallery | About</span>
+        </div>
+
+        <div class="wireframe-gallery">
+
+            <h4>Gallery Title</h4>
+
+            <div class="wireframe-filters">
+                <span>All</span>
+                <span>Nature</span>
+                <span>Art</span>
+            </div>
+
+            <div class="wireframe-grid">
+                <div>Image 1</div>
+                <div>Image 2</div>
+                <div>Image 3</div>
+                <div>Image 4</div>
+                <div>Image 5</div>
+                <div>Image 6</div>
+            </div>
+
+        </div>
+
+        <div class="wireframe-cta">
+            <h4>Call to Action</h4>
+            <button type="button">Explore More</button>
+        </div>
+
+    </div>
+
+    <p>Gallery Layout</p>
+
+</div>
+
+<!-- SPLIT LAYOUT -->
+<div class="layout-option">
+
+    <h4>3. Split Layout</h4>
+
+    <div class="wireframe">
+
+        <!-- Navigation -->
+        <div class="wireframe-nav">
+            <span>LOGO</span>
+            <span>Home | Gallery | About</span>
+        </div>
+
+        <!-- Split Hero -->
+        <div class="wireframe-split-hero">
+
+            <div class="wireframe-split-text">
+                <h4>Main Title</h4>
+                <p>Short description of your website.</p>
+                <button type="button">Button</button>
+            </div>
+
+            <div class="wireframe-split-image">
+                Hero Image
+            </div>
+
+        </div>
+
+        <!-- Features -->
+        <div class="wireframe-features">
+            <div>Feature 1</div>
+            <div>Feature 2</div>
+            <div>Feature 3</div>
+        </div>
+
+        <!-- Content -->
+        <div class="wireframe-content">
+
+            <div class="wireframe-image"></div>
+
+            <div>
+                <h4>Section Title</h4>
+                <p>Additional content goes here.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <p>Split Layout</p>
+
+</div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MAISON FLEUR WEBSITE PREVIEW -->
+        <div class="layout-preview" id="monet-preview">
+
+            <h3>Website Layout Preview</h3>
+
+            <div class="preview-navbar">
+
+                <span>Maison Fleur</span>
+
+                <nav>
+                    <a href="#">Home</a>
+                    <a href="#">Our Story</a>
+                    <a href="#">Contact</a>
+                </nav>
+
+            </div>
+
+            <div class="preview-hero">
+
+                <h2>Where Flowers Bloom</h2>
+
+                <p>
+                    Discover the beauty of nature,
+                    one flower at a time.
+                </p>
+
+                <button type="button" class="preview-button">
+                    Explore Our Flowers
+                </button>
+
+            </div>
+
+            <div class="preview-footer">
+                <p>Made in 2026, UK</p>
+            </div>
+
+        </div>
+
+
+        <!-- MONET COLOUR PALETTE -->
+        <div class="colour-palette">
+
+            <h3>Monet's Colour Palette</h3>
+
+            <div class="palette-colours">
+
+                <!-- SAGE GREEN -->
+                <div class="colour-item">
+
+                    <div class="colour-swatch"
+                         style="background-color: #6F8B65;">
+                    </div>
+
+                    <p>Sage Green</p>
+
+                    <small class="copy-colour"
+                           data-colour="#6F8B65">
+                        #6F8B65
+                    </small>
+
+                </div>
+
+
+                <!-- PEACH -->
+                <div class="colour-item">
+
+                    <div class="colour-swatch"
+                         style="background-color: #E8C6A7;">
+                    </div>
+
+                    <p>Peach</p>
+
+                    <small class="copy-colour"
+                           data-colour="#E8C6A7">
+                        #E8C6A7
+                    </small>
+
+                </div>
+
+
+                <!-- GOLDEN YELLOW -->
+                <div class="colour-item">
+
+                    <div class="colour-swatch"
+                         style="background-color: #D8B95B;">
+                    </div>
+
+                    <p>Golden Yellow</p>
+
+                    <small class="copy-colour"
+                           data-colour="#D8B95B">
+                        #D8B95B
+                    </small>
+
+                </div>
+
+
+                <!-- SOFT BLUE -->
+                <div class="colour-item">
+
+                    <div class="colour-swatch"
+                         style="background-color: #A8BED1;">
+                    </div>
+
+                    <p>Soft Blue</p>
+
+                    <small class="copy-colour"
+                           data-colour="#A8BED1">
+                        #A8BED1
+                    </small>
+
+                </div>
+
+
+                <!-- IVORY -->
+                <div class="colour-item">
+
+                    <div class="colour-swatch"
+                         style="background-color: #F5EBDD;">
+                    </div>
+
+                    <p>Ivory</p>
+
+                    <small class="copy-colour"
+                           data-colour="#F5EBDD">
+                        #F5EBDD
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- CSS CODE SNIPPET -->
+        <div class="code-snippet">
+
+            <h3>CSS Colour Variables</h3>
+
+            <p>
+                Copy these colours into your own website!
+            </p>
+
+            <button type="button" class="copy-code-button">
+                Copy Code
+            </button>
+
+            <pre><code>:root {
+    --sage-green: #6F8B65;
+    --peach: #E8C6A7;
+    --golden-yellow: #D8B95B;
+    --soft-blue: #A8BED1;
+    --ivory: #F5EBDD;
+}</code></pre>
+
+        </div>
+
+
+        <!-- BACK TO GALLERY -->
+        <a href="#gallery" class="back-to-gallery">
+            ← Back to Gallery
+        </a>
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+</html>
